@@ -67,3 +67,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);text-al
 .cert{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a);border-radius:12px;padding:20px 24px}
 .cert p{color:var(--mute);font-size:15px}
 .btn.sm{padding:9px 18px;font-size:14.5px;white-space:nowrap}
+
+@media print{body{opacity:1!important;background:#fff;color:#000;--card:#fff;--text:#000;--mute:#222;--a:#000;--line:#999}
+header,#net,.filters,.btns,form{display:none}
+a[href^="http"]::after{content:" (" attr(href) ")";word-break:break-all}
+.card{break-inside:avoid}}
